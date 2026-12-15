@@ -111,6 +111,8 @@ reproducible. Alphabetical.
 | [Compilatio](https://www.compilatio.net/) | Plagiarism and AI detection for European education institutions |
 | [Copyleaks](https://copyleaks.com/ai-content-detector) | Enterprise AI detection and plagiarism, with LMS integrations |
 | [GPTKit](https://gptkit.ai/) | Multi-model detection reporting a combined score |
+| [GPTOne](https://gptone.me/) | AI text detection in 16 languages and AI image detection in one web tool, with a free tier and a paid API; the site also offers a humanizer |
+
 | [GPTZero](https://gptzero.me/) | The best-known standalone detector; education focus, per-sentence highlighting |
 | [Grammarly](https://www.grammarly.com/ai-detector) | AI detection bundled into the writing assistant |
 | [Hive Moderation](https://hivemoderation.com/ai-generated-content-detection) | Content-moderation API covering AI text and synthetic media |
