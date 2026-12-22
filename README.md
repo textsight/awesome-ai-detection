@@ -89,6 +89,12 @@ Run these yourself; no vendor in the loop.
   the perturbation-curvature method.
 - **[Ghostbuster](https://github.com/vivek3141/ghostbuster)** — code for the Berkeley paper;
   a hosted demo is at [ghostbuster.app](https://ghostbuster.app/).
+- **[inksonar-local](https://github.com/Lavande/inksonar-local)** — MIT-licensed offline
+  CPU ONNX CLI for `.pdf`, `.docx`, and `.txt` files backed by the open-weight
+  [InkSonar/inksonar-mmbert-small](https://huggingface.co/InkSonar/inksonar-mmbert-small)
+  multilingual (`EN`/`ES`/`PT`/`ZH`) 140M distilled model (135.5 MB INT8 & 51.7 MB browser
+  Web Q4; [browser-local demo](https://huggingface.co/spaces/InkSonar/ai-detector-demo)).
+  *Author submission (affiliated with [InkSonar](https://inksonar.com/)).*
 - **[roberta-base-openai-detector](https://huggingface.co/openai-community/roberta-base-openai-detector)**
   — OpenAI's GPT-2 output detector. Historically important, and now a good demonstration of
   why detectors trained on one model generation do not transfer to the next.
